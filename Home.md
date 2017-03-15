@@ -1,4 +1,4 @@
-# Welcome to MetalCow's 2017 Robot Code Repository.
+# Welcome to MetalCow's 2017 Robot Code Repository
 
 ## Overview
 This codebase is for a 2017 FRC Robot designed to compete in the [STEAMWORKS](https://www.youtube.com/watch?v=EMiNmJW7enI) game.
